@@ -1,6 +1,6 @@
-# Hi 👋, I'm Faizan Pathan
+# Hi I'm Faizan Pathan
 
-### 🚀 Aspiring Data Scientist | AI/ML Engineer | Generative AI Enthusiast
+### Data Scientist | AI/ML Engineer | Generative AI Enthusiast
 
 Welcome to my GitHub profile!
 
